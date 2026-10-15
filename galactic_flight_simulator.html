@@ -445,7 +445,7 @@
             gfy = gravitationalForce(x, y, a).fy
             return {
                 fx: gfx + 2 * Omega * vy + Omega**2 * dx + OmegaDot * dy,
-                fy: gfy - 2 * Omega * vx + Omega**2 * dy - OmegaDot * dy,
+                fy: gfy - 2 * Omega * vx + Omega**2 * dy - OmegaDot * dx,
             };
         }
 
